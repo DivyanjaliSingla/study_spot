@@ -1,0 +1,144 @@
+
+.focus-mode-page {
+
+  font-family: 'Poppins', sans-serif;
+  
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  color: #fff;
+}
+
+.focus-mode-page .container {
+  color: #fff;
+  background: #1e1e2f;
+  border-radius: 2rem;
+  padding: 3rem 2rem;
+  box-shadow: 0 0 20px rgba(138, 43, 226, 0.5);
+  width: 320px;
+  text-align: center;
+}
+
+.focus-mode-page h1 {
+  color: #fff;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.focus-mode-page h2 {
+  color: #fff;
+  font-size: 2.5rem;
+  margin: 0;
+  color: #fff;
+}
+
+.focus-mode-page .timer-ring {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 2rem;
+}
+
+.focus-mode-page .progress-ring {
+  transform: rotate(-90deg);
+  transform-origin: center;
+}
+
+.focus-mode-page .progress-ring__circle {
+  transition: stroke-dashoffset 0.3s ease;
+}
+
+.focus-mode-page .custom-time-input {
+  margin-bottom: 1.5rem;
+}
+
+.focus-mode-page .custom-time-input label {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.focus-mode-page .custom-time-input input {
+  background: #29294d;
+  border: none;
+  border-radius: 1rem;
+  padding: 0.5rem 1rem;
+  color: #fff;
+  font-size: 1.1rem;
+  width: 100%;
+  outline: none;
+}
+
+.focus-mode-page .button-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.focus-mode-page .btn {
+  border: none;
+  border-radius: 2rem;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease all;
+}
+
+.focus-mode-page .btn-primary {
+  background: linear-gradient(135deg, #7f00ff, #e100ff);
+  color: white;
+}
+
+.focus-mode-page .btn-primary:hover {
+  opacity: 0.8;
+}
+
+.focus-mode-page .btn-secondary {
+  background: #29294d;
+  color: #fff;
+}
+
+.focus-mode-page .btn-secondary:hover {
+  background: #39396c;
+}
+
+.focus-mode-page p {
+  margin-top: 2rem;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.settings-icon {
+  position: absolute;
+  top: 80px;
+  right: 20px;
+  font-size: 28px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.settings-icon:hover {
+  transform: rotate(20deg);
+}
+
+
+.color-picker {
+  color: #fff;
+
+  margin-top: 2rem;
+}
+
+.color-input {
+  color: #fff;
+
+  margin: 1rem 0;
+}
+
+.color-input label {
+  color: #fff;
+  margin-right: 10px;
+}

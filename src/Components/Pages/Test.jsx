@@ -7,7 +7,6 @@ import Footer from './Footer'
 export default function Test() {
     return (
         <>
-            <Navbar />
             <div className='test mt-5'>
                 <div className='text-center'>
                     <h3>Test Your knowledge</h3>

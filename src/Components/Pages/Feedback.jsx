@@ -5,7 +5,6 @@ import Footer from "./Footer";
 export default function Feedback() {
   return (
     <>
-      <Navbar />
       <h1>Hello Feedback</h1>
       <div className="feedback vh-100">
         <form action="/feedback">

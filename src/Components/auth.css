@@ -1,0 +1,195 @@
+/* General layout */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #a7d7a7;
+    padding: 20px;
+  }
+  
+  .auth-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Form */
+  .auth-card h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+  }
+  
+  .auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  /* Inputs */
+  .auth-card input {
+    padding: 0.75rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Password wrapper */
+  .password-field {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  
+  .password-field input {
+    padding-right: 40px; /* leave space for icon */
+  }
+  
+  .password-field span {
+    position: absolute;
+    right: 12px;
+    cursor: pointer;
+    color: #555;
+  }
+  
+  /* Button */
+  .auth-card button[type='submit'] {
+    padding: 0.75rem;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .auth-card button[type='submit']:hover {
+    background-color: #218838;
+  }
+  
+  /* Divider */
+  .divider {
+    text-align: center;
+    margin: 1.5rem 0;
+    color: #777;
+  }
+  
+  /* Social buttons */
+  .social-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+  }
+  
+  .google-btn,
+  .facebook-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.6rem;
+    background-color: #f1f1f1;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    color: #333;
+    gap: 0.5rem;
+  }
+  
+  .google-btn .icon,
+  .facebook-btn .icon {
+    font-size: 1.1rem;
+  }
+  
+  /* Link */
+  .login-link {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+  
+  .login-link a {
+    color: #28a745;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  /* Responsive */
+  @media (max-width: 480px) {
+    .auth-card {
+      padding: 1.5rem;
+    }
+  
+    .social-buttons {
+      flex-direction: column;
+    }
+  }
+  
+  .form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    justify-content: space-between;
+  }
+  
+  .form-label {
+    flex: 1;
+    min-width: 150px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937; /* dark gray */
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  
+  .form-select {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db; /* light gray border */
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #f9fafb;
+    transition: border-color 0.2s ease;
+    outline: none;
+  }
+  
+  .form-select:focus {
+    border-color: #3b82f6; /* blue on focus */
+    background-color: #fff;
+  }
+  
+  @media (max-width: 600px) {
+    .form-row {
+      flex-direction: column;
+    }
+  }
+  
+  /* Popup text */
+  .popup p {
+    font-size: 1.1rem;
+    color: #d32f2f; /* red color for errors */
+    margin-bottom: 1.2rem;
+  }
+  
+  /* Popup button */
+  .popup button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+  }
+  
+  .popup button:hover {
+    background-color: #218838;
+  }

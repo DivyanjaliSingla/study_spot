@@ -8,7 +8,6 @@ export default function JavaQuiz() {
     let route = "/courses/java"
     return (
         <>
-            <Navbar/>
             <QuizStructure Questions={Questions} path={route}/>
             <Footer/>
         </>

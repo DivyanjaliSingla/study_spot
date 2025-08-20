@@ -9,7 +9,6 @@ export default function Team1() {
   return (
     <>
     <Spinner/>
-    <Navbar/>
     <Header name="Our Team"/>   
     
     {/* <div className="container-xxl py-5">

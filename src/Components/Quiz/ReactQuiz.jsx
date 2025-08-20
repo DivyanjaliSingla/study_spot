@@ -7,7 +7,6 @@ import Footer from '../Pages/Footer'
 export default function ReactQuiz() {
     return (
         <>
-            <Navbar />
             <QuizStructure Questions={Questions} path = "/courses/mern/react"/>
             <Footer />
         </>

@@ -1,0 +1,99 @@
+/* Reset some default styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container for the upload quiz component */
+.upload-quiz-container {
+  max-width: 480px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Title */
+.upload-quiz-container h1 {
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* File input */
+.upload-quiz-container input[type="file"] {
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #ccd0d5;
+  cursor: pointer;
+  width: 100%;
+  transition: border-color 0.3s ease;
+}
+
+.upload-quiz-container input[type="file"]:hover {
+  border-color: #3498db;
+}
+
+/* Button */
+.upload-quiz-container button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.upload-quiz-container button:hover {
+  background: #2980b9;
+}
+
+/* Questions list */
+.upload-quiz-container h2 {
+  margin-top: 30px;
+  font-weight: 700;
+  color: #34495e;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 8px;
+}
+
+.upload-quiz-container ul {
+  list-style-type: disc;
+  text-align: left;
+  margin-top: 15px;
+  padding-left: 20px;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #ccd0d5;
+  border-radius: 6px;
+  background: #fefefe;
+}
+
+.upload-quiz-container ul li {
+  margin-bottom: 10px;
+  line-height: 1.4;
+  font-size: 15px;
+  color: #2c3e50;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .upload-quiz-container {
+    margin: 20px;
+    padding: 20px;
+  }
+}

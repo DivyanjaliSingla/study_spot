@@ -9,7 +9,6 @@ export default function() {
   return (
     <>
     <Spinner/>
-    <Navbar/>
     <Header name="Contact"/>
     <Contact/>
     <Footer/>

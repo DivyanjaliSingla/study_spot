@@ -38,7 +38,6 @@ export default function FeedbackAll() {
 
   return (
     <>
-      <Navbar />
       <Header name="Feedbacks" />
 
       {/* feedback form */}

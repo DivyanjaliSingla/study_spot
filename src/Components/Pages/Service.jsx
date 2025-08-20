@@ -20,7 +20,7 @@ export default function Service() {
             </div>
             <div className="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.3s">
               <div className="service-item text-center pt-3">
-                <Link to="/">
+                <Link to="/online-classes">
                   <div className="p-4">
                     <i className="fa fa-3x fa-globe text-primary mb-4" />
                     <h5 className="mb-3">Online Classes</h5>
@@ -31,13 +31,13 @@ export default function Service() {
             </div>
             <div className="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.5s">
               <div className="service-item text-center pt-3">
-                {/* <Link to="/team"> */}
+                <Link to="/generate-quiz">
                 <div className="p-4">
                   <i className="fa fa-3x fa-home text-primary mb-4" />
-                  <h5 className="mb-3">Home Projects</h5>
-                  <p>Transform your living space with these creative home project ideas that are sure to inspire.</p>
+                  <h5 className="mb-3">Questions generator</h5>
+                  <p>Upload a document to automatically generate quiz questions from its content.</p>
                 </div>
-                {/* </Link> */}
+                </Link>
               </div>
             </div>
             <div className="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.7s">

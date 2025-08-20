@@ -31,15 +31,15 @@ export default function Footer() {
               <h4 className="text-white mb-3">Contact</h4>
               <p className="mb-2">
                 <i className="fa fa-map-marker-alt me-3" />
-                Chennai, Tamil Nadu, India
+                Rajpura, India
               </p>
               <p className="mb-2">
                 <i className="fa fa-phone-alt me-3" />
-                +091 705 088 9705
+                +xxx-xxx-xxx
               </p>
               <p className="mb-2">
                 <i className="fa fa-envelope me-3" />
-                basantgoswami7050@gmail.com
+                xxx@gmail.com
               </p>
               <div className="d-flex pt-2">
                 <a
@@ -51,21 +51,21 @@ export default function Footer() {
                 </a>
                 <a
                   className="btn btn-outline-light btn-social"
-                  href="https://www.facebook.com/basant.bharati.54/"
+                  href="#"
                   target="_blank"
                 >
                   <i className="fab fa-facebook-f" />
                 </a>
                 <a
                   className="btn btn-outline-light btn-social"
-                  href="https://github.com/Basant-goswami"
+                  href="#"
                   target="_blank"
                 >
                   <i className="fab fa-github" />
                 </a>
                 <a
                   className="btn btn-outline-light btn-social"
-                  href="https://www.linkedin.com/in/basant-kumar-bharati"
+                  href="#"
                   target="_blank"
                 >
                   <i className="fab fa-linkedin-in" />
@@ -122,8 +122,7 @@ export default function Footer() {
             <div className="col-lg-3 col-md-6">
               <h4 className="text-white mb-3">Newsletter</h4>
               <p>
-                This website is a Final Year project of IT Department DSCET,
-                Chennai.
+               
               </p>
               <div
                 className="position-relative mx-auto"
@@ -158,7 +157,6 @@ export default function Footer() {
                   href="https://www.linkedin.com/in/basant-kumar-bharati"
                   target="_blank"
                 >
-                  DSCET IT Dept final year student
                 </a>
                 <br />
                 <br />

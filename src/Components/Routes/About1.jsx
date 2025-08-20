@@ -12,7 +12,6 @@ export default function About1() {
   return (
     <>
     <Spinner/>
-    <Navbar/>
     <Header name="About"/>
     <About/>
     <Service/>

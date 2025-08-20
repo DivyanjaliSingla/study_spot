@@ -47,7 +47,6 @@ export default function ShowBook() {
 
   return (
     <>
-      <Navbar />
 
       <div className="container showBook m-5 ">
         <div className="text-center wow fadeInUp" data-wow-delay="0.1s">

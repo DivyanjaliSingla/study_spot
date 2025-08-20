@@ -9,7 +9,6 @@ export default function FullstackQuiz() {
     let route = "/courses/fullstack";
     return (
         <>
-            <Navbar />
             
             <QuizStructure Questions={Questions} path={route}/>
 

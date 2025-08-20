@@ -1,69 +1,63 @@
-let express = require("express");
-let mongoose = require("mongoose");
-let app = express();
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+const express = require("express");
+const mongoose = require("mongoose");
 const cors = require("cors");
-app.use(cors());
-require("dotenv").config();
+const dotenv = require("dotenv");
+const http = require("http");
+const { Server } = require("socket.io");
 
+const connectDB = require("./config/db");
+const messageRoutes = require('./routes/messages');
+const setupSocket = require('./socket'); // ✅ Move all socket logic here
+
+// Other route imports
+const classRoutes = require("./routes/classRoutes");
+const enrollmentRoutes = require("./routes/enrollmentRoutes");
+const feedbackRoutes = require("./routes/feedbackRoutes");
+const googleMeetRoutes = require("./routes/googleMeetRoutes");
+const settingsRoutes = require("./routes/settingRoutes");
+const authRoutes = require("./routes/authRoutes");
+const notesRoutes = require("./routes/notes");
+const Course = require("./models/courseModel");
+const Quiz = require("./models/Quiz");
+const quizRoutes = require("./routes/quiz");
+
+dotenv.config();
+connectDB();
+
+const app = express();
 const port = 3000;
-// let MongoURL = "mongodb://127.0.0.1:27017/eLearning";
+app.use(express.json({ limit: '10mb' }));
+app.use(express.urlencoded({ limit: '10mb', extended: true }));
+app.use(cors({ origin: 'http://localhost:5173' }));
 
-let MongoURL = process.env.DB_URL;
+// REST API Routes
+app.use("/api/feedback", feedbackRoutes);
+app.use("/api/classes", classRoutes);
+app.use("/api/enrollments", enrollmentRoutes);
+app.use("/api", googleMeetRoutes);
+app.use("/api/settings", settingsRoutes);
+app.use("/api/auth", authRoutes);
+app.use("/api/notes", notesRoutes);
+app.use("/api/messages", messageRoutes); // ✅ Add this if not already present
+app.use('/api/quiz', require('./routes/quiz'));
 
-main()
-  .then(console.log("connected to db"))
-  .catch((err) => {
-    console.log(err);
-  });
-async function main() {
-  await mongoose.connect(MongoURL);
-}
-
-let commentSchema = mongoose.Schema({
-  name: String,
-  image: {
-    type: String,
-    default:
-      "https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-chat/ava3.webp",
-
-    set: (v) =>
-      v === ""
-        ? "https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-chat/ava3.webp"
-        : v,
-  },
-  rating: Number,
-  comment: String,
-  date: {
-    type: Date,
-    default: Date.now(),
-  },
+app.get('/api/courses', async (req, res) => {
+  try {
+    const courses = await Course.find(); 
+    res.json(courses);
+  } catch (err) {
+    res.status(500).json({ message: 'Error fetching courses', error: err });
+  }
 });
 
-let Feedback = mongoose.model("Feedback", commentSchema);
 
-app.post("/feedback/new", async (req, res) => {
-  console.log(req.body);
-  let { name, image, rating, comment, date } = req.body;
-  let newFeedback = new Feedback({ name, image, rating, comment, date });
-  await newFeedback.save();
-  res.redirect("https://e-learning-six-iota.vercel.app/feedback");
+// Socket setup
+const server = http.createServer(app);
+const io = new Server(server, {
+  cors: { origin: "http://localhost:5173", methods: ["GET", "POST"] }
 });
+setupSocket(io); // ✅ Use imported socket logic
 
-app.get("/feedback", async (req, res) => {
-  let data = await Feedback.find({});
-  // console.log(data);
-  res.send(data);
-});
-
-app.get("/feedback/:id", async (req, res) => {
-  let { id } = req.params;
-  let data = await Feedback.findOneAndDelete({ _id: id });
-  // console.log(data);
-  res.redirect("https://e-learning-six-iota.vercel.app/feedback");
-});
-
-app.listen(port, () => {
-  console.log(`listening on port ${port}`);
+server.listen(port, () => {
+  console.log(`Server is running on port ${port}`);
 });

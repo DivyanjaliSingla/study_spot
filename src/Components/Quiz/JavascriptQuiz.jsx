@@ -8,7 +8,6 @@ export default function JavascriptQuiz() {
   let route = "/cources/programming/javascript";
   return (
     <>
-    <Navbar/>
     <QuizStructure Questions={Questions} path={route}/>
     <Footer/>
     </>
